@@ -444,7 +444,7 @@
       }
       .why-row__num{font-family:var(--font-display);font-style:italic;font-weight:300;font-size:1.5rem;color:var(--accent);line-height:1.2}
       .why-row h3{font-size:clamp(1.3rem,4vw,1.6rem);letter-spacing:-.015em;margin-bottom:var(--s-2)}
-      .why-row p{color:var(--muted);max-width:60ch}
+      .why-row p{grid-column:2;color:var(--muted);max-width:60ch}
 
       /* ============================================================
          15 · DOCTORS
@@ -788,6 +788,7 @@
         .visit-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-6)}
         .visit-row{border-bottom:0;padding:var(--s-5) 0;min-width:0}
         .why-row{grid-template-columns:80px 220px 1fr;align-items:baseline}
+        .why-row p{grid-column:auto}
         .emergency__in{grid-template-columns:1.25fr .75fr}
         .emergency__ctas{justify-content:flex-end;align-content:center}
         .dark-panel{padding:clamp(36px,7vw,64px)}
